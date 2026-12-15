@@ -1,0 +1,27 @@
+[project]
+name = "algorithmics-python"
+version = "0.1.0"
+description = "Python Algorithmics Exercises"
+readme = "README.md"
+authors = [
+    { name = "Mehdi Benadel", email = "mehdi.benadel@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+]
+
+[project.scripts]
+algorithmics-python = "algorithmics-python:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "notebook>=7.6.5",
+]
